@@ -48,8 +48,7 @@ http://webcache.googleusercontent.com/search?q=cache:OYcPSUzKGVQJ:https://wiki.o
 
 http://webcache.googleusercontent.com/search?q=cache:OqXjK0zKjiMJ:https://wiki.openpilot.org/display/WIKI/About%2BOpenPilot+&cd=82&hl=en&ct=clnk&gl=us&gl=us&strip=1&vwsrc=0
 
-http://webcache.googleusercontent.com/search?
-q=cache:Rfd1lRPdKzEJ:https://wiki.openpilot.org/display/WIKI/Multirotor%2BTransmitter%2BSetup%2BWizard+&cd=51&hl=en&ct=clnk&gl=us&strip=1&vwsrc=0
+http://webcache.googleusercontent.com/search?q=cache:Rfd1lRPdKzEJ:https://wiki.openpilot.org/display/WIKI/Multirotor%2BTransmitter%2BSetup%2BWizard+&cd=51&hl=en&ct=clnk&gl=us&strip=1&vwsrc=0
 
 http://webcache.googleusercontent.com/search?q=cache:VO6Q_Z6KaVcJ:https://wiki.openpilot.org/display/WIKI/Core%2BProducts%2Band%2BFeatures+&cd=13&hl=en&ct=clnk&gl=us&strip=1&vwsrc=0
 
